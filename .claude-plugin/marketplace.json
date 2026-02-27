@@ -1,0 +1,17 @@
+{
+  "name": "marklaczynski-plugins",
+  "description": "Claude Code plugins by Mark Laczynski",
+  "owner": {
+    "name": "Mark Laczynski"
+  },
+  "plugins": [
+    {
+      "name": "idle-notifier",
+      "description": "Desktop notifications when Claude Code is waiting for your input",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/marklaczynski/claude-idle-notifier.git"
+      }
+    }
+  ]
+}
